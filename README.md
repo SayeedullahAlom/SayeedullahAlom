@@ -70,17 +70,17 @@ I enjoy solving algorithmic problems, building ML-based applications, and learni
 
 ## 🚀 Featured Projects
 
-### 🚗 Road Accident Severity Prediction System
+### 👥 Customer Churn Intelligence Platform
 
-**Machine Learning · Python · Scikit-Learn · Streamlit**
+**Python · Machine Learning · Data Science**
 
-A machine learning application that predicts the severity of road accidents based on relevant accident and environmental features.
+A machine learning project focused on understanding and predicting customer churn.
 
-- Built and trained a machine learning classification model
-- Implemented preprocessing and feature transformation pipelines
-- Used Scikit-Learn for model development and evaluation
-- Deployed the model through a Streamlit interface
-- Saved trained models using `joblib`
+- Worked with the IBM Telco Customer Churn dataset
+- Performed data preprocessing and feature analysis
+- Handled categorical and numerical features
+- Explored model training and evaluation
+- Focused on identifying factors contributing to customer churn
 
 ---
 
@@ -99,17 +99,17 @@ A machine learning project for predicting housing prices using structured housin
 
 ---
 
-### 👥 Customer Churn Intelligence Platform
+### 🚗 Road Accident Severity Prediction System
 
-**Python · Machine Learning · Data Science**
+**Machine Learning · Python · Scikit-Learn · Streamlit**
 
-A machine learning project focused on understanding and predicting customer churn.
+A machine learning application that predicts the severity of road accidents based on relevant accident and environmental features.
 
-- Worked with the IBM Telco Customer Churn dataset
-- Performed data preprocessing and feature analysis
-- Handled categorical and numerical features
-- Explored model training and evaluation
-- Focused on identifying factors contributing to customer churn
+- Built and trained a machine learning classification model
+- Implemented preprocessing and feature transformation pipelines
+- Used Scikit-Learn for model development and evaluation
+- Deployed the model through a Streamlit interface
+- Saved trained models using `joblib`
 
 ---
 
