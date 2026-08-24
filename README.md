@@ -1,14 +1,29 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Sayeedullah%20Alom&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Undergrad%20%40%20NIT%20Silchar%20%7C%20DSA%20%7C%20ML%20%7C%20Backend&descAlignY=58&descSize=18"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Sayeedullah%20Alom&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DSA%20%7C%20Machine%20Learning%20%7C%20Python%20Backend%20%7C%20CSE%20Undergrad%20%40%20NIT%20Silchar&descAlignY=58&descSize=18"/>
 
-<a href="#">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8A63D2&center=true&vCenter=true&width=650&lines=Solving+DSA+problems;Building+Machine+Learning+projects;Learning+Python+Backend+Development;Exploring+Data+Science+%26+AI" alt="Typing SVG" />
+<a href="https://github.com/SayeedullahAlom">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8A63D2&center=true&vCenter=true&width=650&lines=Solving+DSA+problems;Building+Machine+Learning+projects;Learning+Python+Backend+Development;Exploring+Data+Science+%26+AI;Always+learning+and+building" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
 
-<!-- Add your actual links here -->
+<a href="https://github.com/SayeedullahAlom">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=SayeedullahAlom&label=Profile%20Views&color=0e75b6&style=flat"/>
 
 </div>
 
@@ -16,119 +31,165 @@
 
 ## 👋 About Me
 
-I'm a **B.Tech Computer Science & Engineering student at NIT Silchar**, interested in **Data Science, Machine Learning, Backend Development, and Problem Solving**.
+I'm a **Computer Science & Engineering undergraduate at NIT Silchar**, interested in **Data Science, Machine Learning, Backend Development, and Problem Solving**.
 
-I enjoy solving algorithmic problems, building ML-based applications, and learning how real-world backend systems are designed and deployed.
+I enjoy solving algorithmic problems, building machine learning applications, working with data, and learning how real-world backend systems are designed.
 
-- 🎓 B.Tech CSE — **NIT Silchar**
-- 💻 Strong focus on **C++ & Data Structures and Algorithms**
+- 🎓 B.Tech in Computer Science & Engineering — **NIT Silchar**
+- 💻 Strong focus on **C++ and Data Structures & Algorithms**
 - 🤖 Learning and building projects in **Machine Learning & Data Science**
-- 🐍 Currently exploring **Python Backend Development with FastAPI**
-- 🗄️ Working with **SQL, MySQL & PostgreSQL**
-- 📊 Interested in **Data Science / ML Engineering**
-- 🚀 Preparing for **SDE, Data Science & ML internships**
-- 🌱 Currently improving **Backend Development, DSA and CS fundamentals**
+- 🐍 Exploring **Python Backend Development with FastAPI**
+- 🗄️ Working with **SQL, MySQL and PostgreSQL**
+- 📊 Interested in **Data Science and ML Engineering**
+- 🚀 Preparing for **SDE, Data Science and ML opportunities**
+- 🌱 Currently strengthening **DSA, SQL, Backend Development and Machine Learning**
 
 ---
 
-## 🛠️ Tech Stack
+<div align="center">
 
-### Programming Languages
+# 🛠️ Tech Stack
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=flat-square)
+### 💻 Programming Languages
 
-### Data Science & Machine Learning
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
+<img src="https://img.shields.io/badge/MATLAB-orange?style=for-the-badge"/>
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+### 🤖 Data Science & Machine Learning
 
-### Backend & Databases
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
 
-![Python](https://img.shields.io/badge/Python_Backend-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
+### ⚙️ Backend & Databases
 
-### Tools
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge"/>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+### 🔧 Tools
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white"/>
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 👥 Customer Churn Intelligence Platform
+<table>
+<tr>
 
-**Python · Machine Learning · Data Science**
+<td width="50%" valign="top">
 
-A machine learning project focused on understanding and predicting customer churn.
+## 🚗 Road Accident Severity Prediction
+
+`Python` `Pandas` `Scikit-Learn` `Streamlit` `Machine Learning`
+
+A Machine Learning web application for predicting the severity of road accidents using relevant accident and environmental features.
+
+### Highlights
+
+- Built a classification model for accident severity prediction
+- Performed data preprocessing and feature engineering
+- Used Scikit-Learn for model training and evaluation
+- Implemented preprocessing pipelines
+- Deployed the model using Streamlit
+- Used `joblib` for model persistence
+
+<a href="https://github.com/SayeedullahAlom/Road-Accident-Prediction-Model">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 👥 Customer Churn Intelligence Platform
+
+`Python` `Pandas` `Scikit-Learn` `Machine Learning`
+
+A Machine Learning project focused on analyzing customer behavior and predicting customer churn.
+
+### Highlights
 
 - Worked with the IBM Telco Customer Churn dataset
-- Performed data preprocessing and feature analysis
-- Handled categorical and numerical features
-- Explored model training and evaluation
-- Focused on identifying factors contributing to customer churn
+- Performed data preprocessing and exploratory analysis
+- Handled numerical and categorical features
+- Built ML preprocessing pipelines
+- Applied machine learning models for churn prediction
+- Analyzed factors associated with customer churn
 
----
+<a href="https://github.com/SayeedullahAlom/customer-churn-intelligence-platform">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-### 🏠 House Price Prediction
+</td>
 
-**Machine Learning · Python · Pandas · Scikit-Learn**
+</tr>
 
-A machine learning project for predicting housing prices using structured housing data.
+<tr>
+
+<td width="50%" valign="top">
+
+## 🏠 House Price Prediction
+
+`Python` `Pandas` `Scikit-Learn` `Random Forest` `Machine Learning`
+
+A machine learning project for predicting house prices from structured housing data.
+
+### Highlights
 
 - Performed data preprocessing and exploratory analysis
-- Used `SimpleImputer`, `StandardScaler` and `OneHotEncoder`
-- Built preprocessing pipelines using `ColumnTransformer`
+- Used `SimpleImputer`
+- Applied `StandardScaler`
+- Used `OneHotEncoder`
+- Built pipelines using `ColumnTransformer`
 - Applied Random Forest Regression
-- Used train/test splitting and model evaluation
 - Saved the trained model and preprocessing pipeline
 
----
+</td>
 
-### 🚗 Road Accident Severity Prediction System
+<td width="50%" valign="top">
 
-**Machine Learning · Python · Scikit-Learn · Streamlit**
+## 🏨 Hostel Mess Management System
 
-A machine learning application that predicts the severity of road accidents based on relevant accident and environmental features.
+`UML` `Software Engineering` `StarUML`
 
-- Built and trained a machine learning classification model
-- Implemented preprocessing and feature transformation pipelines
-- Used Scikit-Learn for model development and evaluation
-- Deployed the model through a Streamlit interface
-- Saved trained models using `joblib`
+A system designed to model and manage hostel mess-related activities.
 
----
-
-### 🏨 Hostel Mess Management System
-
-**UML · Software Engineering**
-
-A UML-based system designed to model hostel mess operations.
+### Highlights
 
 - Designed Use Case Diagram
 - Designed Class Diagram
-- Identified actors, use cases, classes and relationships
-- Modeled interactions between boarders, MMC, Prefects and Wardens
+- Identified actors and use cases
+- Modeled relationships between system entities
+- Applied UML principles for system design
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-## 🧠 Data Structures & Algorithms
+# 🧠 Data Structures & Algorithms
 
-I regularly practice **DSA and competitive programming**, mainly using C++.
+I regularly practice **Data Structures & Algorithms using C++** and focus on improving problem-solving and algorithmic thinking.
 
 ### Topics
 
@@ -138,36 +199,56 @@ I regularly practice **DSA and competitive programming**, mainly using C++.
 - Sliding Window
 - Stack & Queue
 - Linked List
-- Binary Trees
 - Binary Search
+- Binary Trees
 - Recursion & Backtracking
-- Dynamic Programming
 - Greedy Algorithms
+- Dynamic Programming
 - Graphs
 - Heap / Priority Queue
 - STL
 
-### Platforms
+### Problem Solving Platforms
 
-- LeetCode
-- CodeChef
-- Codeforces
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+<a href="https://codeforces.com/">
+<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</a>
 
 ---
 
-## 📚 Currently Learning
+# 🏆 Coding Profiles
+
+<div align="center">
+
+| Platform | Profile |
+|:---:|:---:|
+| 🟠 **LeetCode** | [SayeedullahAlom](https://leetcode.com/) |
+| 🟤 **CodeChef** | [SayeedullahAlom](https://www.codechef.com/) |
+| 🔵 **Codeforces** | [SayeedullahAlom](https://codeforces.com/) |
+
+</div>
+
+---
+
+# 📚 Currently Learning
 
 ```text
 Data Structures & Algorithms
-        ↓
+            ↓
 Advanced Dynamic Programming
-        ↓
+            ↓
 SQL & Database Systems
-        ↓
+            ↓
 Python Backend + FastAPI
-        ↓
+            ↓
 Machine Learning
-        ↓
+            ↓
 Deep Learning
-        ↓
+            ↓
 System Design
