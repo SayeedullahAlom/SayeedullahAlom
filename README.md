@@ -176,12 +176,14 @@ I regularly practice Data Structures & Algorithms using C++ and focus on improvi
 ### 📊 GitHub Stats
 
 <div align="center">
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=SayeedullahAlom&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=SayeedullahAlom&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SayeedullahAlom&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SayeedullahAlom&layout=compact&theme=tokyonight&hide_border=true"/>
 </div>
+
 <div align="center">
 <img src="https://streak-stats.demolab.com/?user=SayeedullahAlom&theme=tokyonight&hide_border=true"/>
 </div>
+
 <div align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SayeedullahAlom&theme=tokyo-night&hide_border=true"/>
 </div>
